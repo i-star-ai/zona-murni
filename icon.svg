@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512" role="img" aria-label="Ikon Zona Waktu Murni Dunia">
+  <defs>
+    <radialGradient id="bgGlow" cx="50%" cy="46%" r="52%">
+      <stop offset="0%" stop-color="#0ea5e9" stop-opacity="0.28" />
+      <stop offset="65%" stop-color="#0284c7" stop-opacity="0.06" />
+      <stop offset="100%" stop-color="#020617" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="oceanGrad" cx="42%" cy="38%" r="65%">
+      <stop offset="0%" stop-color="#0c4a6e" />
+      <stop offset="60%" stop-color="#082f49" />
+      <stop offset="100%" stop-color="#030712" />
+    </radialGradient>
+    <radialGradient id="zenithGlow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#fde047" stop-opacity="0.95" />
+      <stop offset="45%" stop-color="#f59e0b" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#f59e0b" stop-opacity="0" />
+    </radialGradient>
+    <clipPath id="globeClip">
+      <circle cx="256" cy="256" r="152" />
+    </clipPath>
+  </defs>
+
+  <!-- Latar penuh #020617 aman untuk ikon maskable Android maupun square/rounded iOS -->
+  <rect width="512" height="512" fill="#020617" />
+  <circle cx="256" cy="256" r="236" fill="url(#bgGlow)" />
+
+  <!-- Bola Bumi -->
+  <circle cx="256" cy="256" r="152" fill="url(#oceanGrad)" />
+
+  <g clip-path="url(#globeClip)">
+    <!-- Sorotan pita 15 derajat halus -->
+    <rect x="204" y="100" width="52" height="312" fill="#38bdf8" fill-opacity="0.08" />
+    <rect x="256" y="100" width="52" height="312" fill="#0ea5e9" fill-opacity="0.14" />
+
+    <!-- Garis lintang referensi -->
+    <line x1="100" y1="194" x2="412" y2="194" stroke="#94a3b8" stroke-opacity="0.28" stroke-width="4" />
+    <line x1="100" y1="318" x2="412" y2="318" stroke="#94a3b8" stroke-opacity="0.28" stroke-width="4" />
+    <line x1="100" y1="256" x2="412" y2="256" stroke="#38bdf8" stroke-opacity="0.58" stroke-width="5" stroke-dasharray="12 10" />
+
+    <!-- Garis bujur / meridian 15 derajat -->
+    <ellipse cx="256" cy="256" rx="52" ry="152" fill="none" stroke="#38bdf8" stroke-opacity="0.45" stroke-width="5" />
+    <ellipse cx="256" cy="256" rx="108" ry="152" fill="none" stroke="#38bdf8" stroke-opacity="0.32" stroke-width="4" />
+    <line x1="256" y1="100" x2="256" y2="412" stroke="#7dd3fc" stroke-opacity="0.88" stroke-width="7" />
+
+    <!-- Garis Batas Tanggal / aksen putus-putus rose -->
+    <path d="M 332 104 Q 368 256 332 408" fill="none" stroke="#fb7185" stroke-opacity="0.82" stroke-width="5" stroke-dasharray="12 9" />
+
+    <!-- Titik Antipode / aksen ungu -->
+    <circle cx="192" cy="298" r="14" fill="none" stroke="#e879f9" stroke-opacity="0.85" stroke-width="4" />
+    <circle cx="192" cy="298" r="6" fill="#d946ef" />
+
+    <!-- Titik Zenit / Kiblat amber -->
+    <circle cx="308" cy="216" r="32" fill="url(#zenithGlow)" />
+    <circle cx="308" cy="216" r="11" fill="#fef08a" stroke="#d97706" stroke-width="3.5" />
+  </g>
+
+  <!-- Lingkaran tepi luar globe -->
+  <circle cx="256" cy="256" r="152" fill="none" stroke="#38bdf8" stroke-opacity="0.78" stroke-width="8" />
+</svg>
